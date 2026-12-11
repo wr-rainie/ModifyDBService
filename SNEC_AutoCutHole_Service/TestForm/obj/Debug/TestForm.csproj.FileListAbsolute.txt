@@ -1,0 +1,12 @@
+C:\Program Files (x86)\SNEC AutoCutHole Service\log4net.config
+C:\Program Files (x86)\SNEC AutoCutHole Service\TestForm.exe.config
+C:\Program Files (x86)\SNEC AutoCutHole Service\TestForm.exe
+C:\Program Files (x86)\SNEC AutoCutHole Service\TestForm.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.csproj.AssemblyReference.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.Form1.resources
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.Properties.Resources.resources
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.csproj.GenerateResource.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.csproj.CoreCompileInputs.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.csproj.CopyComplete
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.exe
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\TestForm\obj\Debug\TestForm.pdb

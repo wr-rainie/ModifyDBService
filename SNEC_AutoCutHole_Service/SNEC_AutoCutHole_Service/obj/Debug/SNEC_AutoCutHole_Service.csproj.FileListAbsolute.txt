@@ -1,0 +1,19 @@
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\SNEC_AutoCutHole_Service.exe.config
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\SNEC_AutoCutHole_Service.exe
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\SNEC_AutoCutHole_Service.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\SNEC_AutoCutHole_ServiceHandler.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\SNEC_AutoCutHole_ServiceHandler.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.csproj.AssemblyReference.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.csproj.CoreCompileInputs.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.csproj.CopyComplete
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.exe
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.ProjectInstaller.resources
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\obj\Debug\SNEC_AutoCutHole_Service.csproj.GenerateResource.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\log4net.config
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\log4net.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service\bin\Debug\log4net.xml
+C:\Program Files (x86)\SNEC AutoCutHole Service\log4net.config
+C:\Program Files (x86)\SNEC AutoCutHole Service\SNEC_AutoCutHole_Service.exe.config
+C:\Program Files (x86)\SNEC AutoCutHole Service\SNEC_AutoCutHole_Service.exe
+C:\Program Files (x86)\SNEC AutoCutHole Service\SNEC_AutoCutHole_Service.pdb

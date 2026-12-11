@@ -1,0 +1,10 @@
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\bin\Debug\SNEC_AutoCutHole_ServiceHandler.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\bin\Debug\SNEC_AutoCutHole_ServiceHandler.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\obj\Debug\SNEC_AutoCutHole_ServiceHandler.csproj.AssemblyReference.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\obj\Debug\SNEC_AutoCutHole_ServiceHandler.csproj.CoreCompileInputs.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\obj\Debug\SNEC_AutoCutHole_ServiceHandler.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\obj\Debug\SNEC_AutoCutHole_ServiceHandler.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\bin\Debug\log4net.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\bin\Debug\log4net.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\obj\Debug\SNEC_AutoCutHole_ServiceHandler.csproj.CopyComplete
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\SNEC_AutoCutHole_ServiceHandler\bin\Debug\log4net.config

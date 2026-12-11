@@ -1,0 +1,76 @@
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\CommonServiceLocator.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Unity.Wpf.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Wpf.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.ValueTuple.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Abstractions.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Container.dll
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Unity.Wpf.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Unity.Wpf.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Wpf.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Wpf.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.ValueTuple.xml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Abstractions.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Container.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.AssemblyReference.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\Views\MainWindow.g.cs
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\App.g.cs
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\Views\MainWindow.baml
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.Properties.Resources.resources
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.GenerateResource.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.CoreCompileInputs.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.CopyComplete
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\S3D AutoCutHole ServiceManager.exe.config
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\S3D AutoCutHole ServiceManager.exe
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\S3D AutoCutHole ServiceManager.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager_MarkupCompile.cache
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager_MarkupCompile.lref
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager.g.resources
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager.exe
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager.pdb
+C:\Users\DCC\Desktop\WorkingCopy\宁波院\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\ModifyDatabase.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\ModifyDatabase.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\S3D AutoCutHole ServiceManager.exe.config
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\S3D AutoCutHole ServiceManager.exe
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\S3D AutoCutHole ServiceManager.pdb
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\CommonServiceLocator.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Unity.Wpf.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Wpf.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.ValueTuple.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Windows.Interactivity.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Abstractions.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Container.dll
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.pdb
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Unity.Wpf.pdb
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Unity.Wpf.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Wpf.pdb
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Prism.Wpf.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\System.ValueTuple.xml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Abstractions.pdb
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\bin\Debug\Unity.Container.pdb
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.AssemblyReference.cache
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\Views\MainWindow.g.cs
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\App.g.cs
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager_MarkupCompile.cache
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager_MarkupCompile.lref
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\Views\MainWindow.baml
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager.g.resources
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.Properties.Resources.resources
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.GenerateResource.cache
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.CoreCompileInputs.cache
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\ModifyDB.csproj.CopyComplete
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager.exe
+D:\Project\ByDay\20231124宁波院开孔工具\源代码\SNEC_AutoCutHole_Service\ModifyDB\obj\Debug\S3D AutoCutHole ServiceManager.pdb

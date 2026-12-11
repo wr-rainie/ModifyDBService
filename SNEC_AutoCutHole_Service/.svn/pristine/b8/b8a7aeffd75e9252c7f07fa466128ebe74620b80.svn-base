@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SNEC_AutoCutHole_Service", "SNEC_AutoCutHole_Service\SNEC_AutoCutHole_Service.csproj", "{15ED5856-CBB2-453F-BB44-76E5F3E3C500}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SNEC_AutoCutHole_ServiceHandler", "SNEC_AutoCutHole_ServiceHandler\SNEC_AutoCutHole_ServiceHandler.csproj", "{674B957F-CC83-4C8B-8061-D4EE322C2A63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModifyDB", "ModifyDB\ModifyDB.csproj", "{2A1A9258-7343-4DCF-9382-92528C6E3A15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestForm", "TestForm\TestForm.csproj", "{81B20A51-E32A-4E31-B62F-7150AE435BC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15ED5856-CBB2-453F-BB44-76E5F3E3C500}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15ED5856-CBB2-453F-BB44-76E5F3E3C500}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15ED5856-CBB2-453F-BB44-76E5F3E3C500}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15ED5856-CBB2-453F-BB44-76E5F3E3C500}.Release|Any CPU.Build.0 = Release|Any CPU
+		{674B957F-CC83-4C8B-8061-D4EE322C2A63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{674B957F-CC83-4C8B-8061-D4EE322C2A63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{674B957F-CC83-4C8B-8061-D4EE322C2A63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{674B957F-CC83-4C8B-8061-D4EE322C2A63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A1A9258-7343-4DCF-9382-92528C6E3A15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A1A9258-7343-4DCF-9382-92528C6E3A15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A1A9258-7343-4DCF-9382-92528C6E3A15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A1A9258-7343-4DCF-9382-92528C6E3A15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81B20A51-E32A-4E31-B62F-7150AE435BC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81B20A51-E32A-4E31-B62F-7150AE435BC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81B20A51-E32A-4E31-B62F-7150AE435BC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81B20A51-E32A-4E31-B62F-7150AE435BC4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B4C2FC8-FEC6-466D-AEB9-4ADF40677E99}
+	EndGlobalSection
+EndGlobal
