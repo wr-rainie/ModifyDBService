@@ -1,0 +1,16 @@
+# Visual Studio 缓存
+.vs/
+
+# 编译输出
+[Bb]in/
+[Oo]bj/
+
+# 用户本地设置
+*.user
+*.suo
+
+# SVN 缓存
+.svn/
+
+# NuGet 包
+packages/
